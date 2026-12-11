@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Tide — To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">✦ a little space to breathe ✦</p>
+        <h1>Blue Tide<span>.</span></h1>
+        <p class="subtitle">Make waves, one little task at a time.</p>
+      </div>
+      <div class="bubble bubble-one"></div>
+      <div class="bubble bubble-two"></div>
+      <div class="hero-creature" aria-hidden="true">𓆝</div>
+    </header>
+
+    <section class="todo-card" aria-label="To-do list">
+      <div class="card-heading">
+        <div>
+          <p class="eyebrow dark">YOUR LITTLE OCEAN OF TASKS</p>
+          <h2>Today's plans <span>☁</span></h2>
+        </div>
+        <div class="shell-icon" aria-hidden="true">🐚</div>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">Add a task</label>
+        <input id="task-input" type="text" placeholder="What’s on your mind, little fish?" maxlength="100" autocomplete="off">
+        <button class="add-button" type="submit"><span>＋</span> Add task</button>
+      </form>
+
+      <div class="list-topline">
+        <span id="task-count">0 tasks floating around</span>
+        <span class="tiny-wave" aria-hidden="true">〰 〰</span>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state">
+        <span class="empty-fish">🐠</span>
+        Your ocean is peaceful for now.<br>Drop a task in the sea!
+      </p>
+
+      <footer class="card-footer">
+        <span>☼ take it one wave at a time</span>
+        <span class="footer-bubbles" aria-hidden="true">° ○ °</span>
+      </footer>
+    </section>
+    <p class="page-note">made of little waves & big dreams <span>♡</span></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
